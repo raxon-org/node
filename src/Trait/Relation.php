@@ -147,6 +147,7 @@ trait Relation {
                             ){
                                 $one_many = $node->get($relation->attribute);
                                 if(is_object($one_many)){
+                                    trace();
                                     ddd($one_many);
                                     if(!property_exists($one_many, 'limit')){
                                         throw new Exception('Relation: ' . $relation->attribute . ' has no limit');
