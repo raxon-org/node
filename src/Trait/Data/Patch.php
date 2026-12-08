@@ -120,8 +120,7 @@ trait Patch {
             ){
                 $node = $node->data();
             } else {
-                $node = (object) $node;
-                //was below...
+                //nothing, was below...
                 //$node = Core::object($node, Core::OBJECT_OBJECT);
             }
             $record = (object) [];
