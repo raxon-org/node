@@ -120,7 +120,9 @@ trait Patch {
             ){
                 $node = $node->data();
             } else {
-                $node = Core::object($node, Core::OBJECT_OBJECT);
+                $node = (object) $node;
+                //was below...
+                //$node = Core::object($node, Core::OBJECT_OBJECT);
             }
             $record = (object) [];
             if(property_exists($node, 'uuid')){
