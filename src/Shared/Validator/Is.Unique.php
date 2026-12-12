@@ -53,6 +53,7 @@ function validate_is_unique(App $object, object $record, mixed $value='', mixed 
                     $value_count++;
                 }
             }
+            d($object->request());
             d($value_count);
             d($value);
             d($explode);
