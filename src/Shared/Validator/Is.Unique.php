@@ -59,10 +59,12 @@ function validate_is_unique(App $object, object $record, mixed $value='', mixed 
                 $value[0] === '' &&
                 array_key_exists(0, $explode)
             ){
+                /*
                 $logger_node = $object->logger('node');
                 if($logger_node){
                     $logger_node->info('Is.Unique: ' . $explode[0] . ' is empty', [ $uuid ]);
                 }
+                */
                 return false;
             }
         }
