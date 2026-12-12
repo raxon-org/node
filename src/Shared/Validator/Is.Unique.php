@@ -53,6 +53,9 @@ function validate_is_unique(App $object, object $record, mixed $value='', mixed 
                     $value_count++;
                 }
             }
+            d($value_count);
+            d($value);
+            d($explode);
             if(
                 $value_count === 1 &&
                 $value[0] === null ||
